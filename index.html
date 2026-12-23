@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zihan Yin (Astrid)</title>
+  <meta name="description" content="Zihan Yin (Astrid), Computer Science undergraduate at MUST. Exploring how AI can understand human context, support everyday wellbeing, and enable more natural interactions.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231c1916'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%236f9e93'%3EZY%3C/text%3E%3C/svg%3E">
+  <script>
+    (function () {
+      var theme = localStorage.getItem("theme");
+      if (theme === "light") document.documentElement.dataset.theme = "light";
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,300..500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="topbar">
+        <p class="eyebrow">
+          Macao · Spatial AI · Interaction
+        </p>
+        <div class="controls">
+          <button class="control" type="button" id="theme-toggle" aria-label="Toggle light and dark mode">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          </button>
+        </div>
+      </div>
+      <h1 class="name">Zihan Yin</h1>
+      <p class="alias">Astrid</p>
+      <p class="tagline">
+        Exploring how AI can understand human context, support everyday wellbeing, and enable more natural interactions.
+      </p>
+      <nav class="links" aria-label="Contact">
+        <a href="mailto:iamyinzihan@gmail.com" aria-label="Email" title="iamyinzihan@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
+        </a>
+        <a href="https://github.com/code-yin" aria-label="GitHub" title="github.com/code-yin" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+        </a>
+      </nav>
+      <div class="tabs" role="tablist" aria-label="Sections">
+        <button role="tab" id="tab-about" aria-controls="about" data-tab="about">
+          About
+        </button>
+        <button role="tab" id="tab-work" aria-controls="work" data-tab="work">
+          Work
+        </button>
+        <button role="tab" id="tab-news" aria-controls="news" data-tab="news">
+          News
+        </button>
+        <button role="tab" id="tab-direction" aria-controls="direction" data-tab="direction">
+          Direction
+        </button>
+      </div>
+    </header>
+    <main>
+      <!-- About -->
+      <section class="panel" id="about" role="tabpanel" aria-labelledby="tab-about">
+        <div class="about">
+          <div class="bio">
+            <p class="dropcap">I am a second-year Computer Science undergraduate at <a href="https://www.must.edu.mo/" target="_blank" rel="noopener">Macau University of Science and Technology</a>, interested in Human–Computer Interaction (HCI), human-centered AI, and interactive systems.</p>
+            <p>My work spans three connected areas: designing conversational experiences that help people express and reflect on their ideas, developing spatial interfaces that ground AI-generated information in physical environments, and building wearable systems that translate human activity into accessible feedback.</p>
+            <p>Through these projects, I have become increasingly interested in a broader question: how can we design intelligent technologies that do not simply perform tasks, but meaningfully support people's experiences, behaviours, and everyday lives?</p>
+            <p>In summer 2026, I attended the Peking University Summer School, studying large language models, efficient deep learning, and quantitative finance. I am currently exploring how to extend my technical background towards human-centered research, particularly in playful digital wellbeing and context-aware AI interaction.</p>
+          </div>
+          <div class="gallery" id="gallery" aria-roledescription="carousel" aria-label="Photos">
+            <div class="gallery-frame">
+              <div class="gallery-track" id="gallery-track" tabindex="0" aria-label="Photos, use arrow keys to browse">
+                <figure class="slide" aria-roledescription="slide" aria-label="1 / 6">
+                  <img src="./assets/photos/01-plaza.jpg" width="800" height="1000" alt="Zihan Yin, wearing glasses and a beige jacket, smiling at the camera on an evening street.">
+                  <figcaption>An evening out</figcaption>
+                </figure>
+                <figure class="slide" aria-roledescription="slide" aria-label="2 / 6">
+                  <img src="./assets/photos/02-seaside.jpg" width="800" height="1000" loading="lazy" alt="Zihan shading her eyes by the water, with a bridge and the city behind.">
+                  <figcaption>By the water</figcaption>
+                </figure>
+                <figure class="slide" aria-roledescription="slide" aria-label="3 / 6">
+                  <img src="./assets/photos/03-arch.jpg" width="800" height="1000" loading="lazy" alt="Zihan running through a stone archway in a black robe, seen from behind.">
+                  <figcaption>Through the archway</figcaption>
+                </figure>
+                <figure class="slide" aria-roledescription="slide" aria-label="4 / 6">
+                  <img src="./assets/photos/04-huawei.jpg" width="800" height="1000" loading="lazy" alt="Zihan working on a laptop at a competition table.">
+                  <figcaption>Huawei ICT Competition 2025–2026, Macao final</figcaption>
+                </figure>
+                <figure class="slide" aria-roledescription="slide" aria-label="5 / 6">
+                  <img src="./assets/photos/05-award.jpg" width="800" height="1000" loading="lazy" alt="Zihan on stage holding a sign reading First Prize (Technology).">
+                  <figcaption>First Prize (Technology), AI + Esports Innovation Application Contest</figcaption>
+                </figure>
+                <figure class="slide" aria-roledescription="slide" aria-label="6 / 6">
+                  <img src="./assets/photos/06-trophy.jpg" width="800" height="1000" loading="lazy" alt="Zihan holding up a gold trophy with ribbons.">
+                  <figcaption>Merit Award, 11th GBA IT Application System Development Contest (Macao)</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="gallery-nav">
+              <button class="gallery-btn" type="button" id="gallery-prev" aria-label="Previous photo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+              </button>
+              <div class="gallery-dots" id="gallery-dots" role="group" aria-label="Choose a photo"></div>
+              <button class="gallery-btn" type="button" id="gallery-next" aria-label="Next photo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <h2>
+          Selected work
+        </h2>
+        <ul class="brief">
+          <li>
+            <a href="#work-zhidong" data-goto="work">Zhidong–Smartfit</a>
+            Wearable feedback for daily strength training, still being refined.
+          </li>
+          <li>
+            <a href="#work-phantom" data-goto="work">Phantom</a>
+            Human–AI co-writing that asks before it writes.
+          </li>
+          <li>
+            <a href="#work-smartsurface" data-goto="work">SmartSurface</a>
+            AI information anchored to desks, walls and book pages.
+          </li>
+        </ul>
+        <button class="more" type="button" data-goto="work">
+          … all work
+        </button>
+        <h2>
+          News
+        </h2>
+        <ol class="news" data-preview="3"></ol>
+        <button class="more" type="button" data-goto="news">
+          … all news
+        </button>
+      </section>
+      <!-- Work -->
+      <section class="panel" id="work" role="tabpanel" aria-labelledby="tab-work" hidden>
+        <article class="work" id="work-zhidong">
+          <header>
+            <h2>
+              Zhidong–Smartfit: Wearable Feedback for Daily Strength Training
+            </h2>
+            <p class="meta">
+              13 Jan 2026 – present · App development, hardware, hardware–software integration
+            </p>
+          </header>
+          <p>Inertial sensors on the upper arm and forearm stream motion to a computer that tracks the elbow angle, recognises the exercise and scores each repetition. I worked on the wearable hardware, on the link that carries the sensor stream into the software and the app, and on the app itself, where rep counts, form scores and error cues have to be readable mid-set, and a training plan can be edited and followed through the day. The team is still refining the system, and we are exploring incubating it as a product for everyday training.</p>
+        </article>
+        <article class="work" id="work-phantom">
+          <header>
+            <h2>
+              Phantom: Human–AI Co-Writing System
+            </h2>
+            <p class="meta">
+              Nov 2025 – Present · Part-time Research Assistant &amp; Front-end Lead
+            </p>
+          </header>
+          <p>A human–AI co-writing project exploring the intersection of artificial intelligence and creative expression.</p>
+          <p>My contributions focus on interaction-flow design and front-end development, including translating design concepts into functional application experiences and integrating LLM-based capabilities.</p>
+          <p>Through this project, I have gained practical experience in developing interactive AI applications and exploring how human-centered design can shape interactions with intelligent systems.</p>
+          <p>Presented at the 2026 Digital Culture Development Forum.</p>
+        </article>
+        <article class="work" id="work-smartsurface">
+          <header>
+            <h2>
+              SmartSurface: Embodied Display and Interaction for Smart Glasses
+            </h2>
+            <p class="meta">
+              Oct 2026 – present · Surface geometry module · HKAE Multinational Finals 2027, theme: Human–AI Collaboration
+            </p>
+          </header>
+          <p>A wearable spatial interface that anchors AI information onto real surfaces such as desks, walls and book pages, instead of floating overlays in the wearer’s view. My module recovers a marker-free metric point cloud, surface normals and focal length with MoGe-2, separates wall, floor and desk with Mask2Former, and runs a synthetic self-check that keeps the measured desk size within 15% of ground truth.</p>
+        </article>
+        <article class="work work-quiet" id="work-evaluate">
+          <header>
+            <h2>
+              Multi-Agent LLM Research Project
+            </h2>
+            <p class="meta">
+              Research Collaborator · Macau University of Science and Technology · May 2026 – Present
+            </p>
+          </header>
+          <p>Contributed to a collaborative research project involving multi-agent large language models.</p>
+          <p>My work focuses on experimental evaluation, system analysis, and research documentation. I have also contributed to academic writing in collaboration with PhD researchers.</p>
+          <p>This experience has strengthened my understanding of empirical research, experimental analysis, and collaborative academic work.</p>
+        </article>
+      </section>
+      <!-- News -->
+      <section class="panel" id="news" role="tabpanel" aria-labelledby="tab-news" hidden>
+        <h2 class="sr-only">News</h2>
+        <ol class="news" id="news-list">
+          <li>
+            <time datetime="2025-11-17">Nov 2025 – Present</time>
+            <p>Joined <a href="#work-phantom" data-goto="work">Phantom</a> on 17 Nov 2025 as a part-time research assistant. The project is still running and is expected to finish in 2028.</p>
+          </li>
+          <li>
+            <time datetime="2026-01-13">Jan 2026 – Present</time>
+            <p>Building <a href="#work-zhidong" data-goto="work">Zhidong–Smartfit</a> since 13 Jan 2026: the app, the wearable hardware, and the link between them. The team is still refining the system, and exploring whether to incubate it as a product.</p>
+          </li>
+          <li>
+            <time datetime="2026-05">May 2026 – Present</time>
+            <p>Joined a <a href="#work-evaluate" data-goto="work">multi-agent LLM research project</a> at MUST as a research collaborator, working on experimental evaluation with PhD researchers.</p>
+          </li>
+          <li>
+            <time datetime="2026-10">Oct 2026 – Present</time>
+            <p>Working on the surface geometry module of <a href="#work-smartsurface" data-goto="work">SmartSurface</a> since October 2026.</p>
+          </li>
+          <li>
+            <time datetime="2026-10-23">Oct 2026 – Apr 2027 <span class="upcoming">Upcoming</span></time>
+            <p>Selected as a finalist for the HKAE Multinational Finals (theme: Human–AI Collaboration) with <a href="#work-smartsurface" data-goto="work">SmartSurface</a>, the sole team from Macao. The competition runs from 23 Oct 2026 to 10 Apr 2027.</p>
+          </li>
+          <li>
+            <time datetime="2027-01">Jan 2027 <span class="upcoming">Upcoming</span></time>
+            <p>National finals of the 2026 National Esports Vocational Skills Competition, in January 2027.</p>
+          </li>
+          <li>
+            <time datetime="2026-11-13">13 Nov 2026</time>
+            <p>Excellent Award, AIC Provincial Round.</p>
+          </li>
+          <li>
+            <time datetime="2026-10-24">24 Oct 2026</time>
+            <p>Merit Award, 11th GBA IT Application System Development Contest (Macao).</p>
+          </li>
+          <li>
+            <time datetime="2026-09-20">20 Sep 2026</time>
+            <p>First Prize (Technology), AI + Esports Innovation Application Contest, Guangxi.</p>
+          </li>
+          <li>
+            <time datetime="2026-07-06">6 Jul – 9 Aug 2026</time>
+            <p>Peking University Summer School: Efficient Computing for Deep Learning, Large Language Models: Fundamentals to Practice, and Quantitative Finance. My course paper asked whether “emergent” abilities are an artefact of the evaluation metric.</p>
+          </li>
+          <li>
+            <time datetime="2026-03-21">21 Mar 2026</time>
+            <p>7th place in the Macau qualifying round, HSBC/UM Macau Business Case Competition.</p>
+          </li>
+          <li>
+            <time datetime="2025-12-08">8 Dec 2025</time>
+            <p>Excellent Prize, Huawei ICT Competition 2025–2026, Macao Final.</p>
+          </li>
+        </ol>
+      </section>
+      <!-- Direction -->
+      <section class="panel" id="direction" role="tabpanel" aria-labelledby="tab-direction" hidden>
+        <div class="direction">
+          <div>
+            <h2>What I Want to Explore</h2>
+            <p>My broader interest is in designing intelligent systems that are responsive to human context, needs, and experiences.</p>
+            <p>I am particularly interested in two directions:</p>
+            <ol class="paths">
+              <li>
+                <h3>Context-Aware and Embodied AI</h3>
+                <p>How can AI systems understand the physical environments and activities in which people interact with them? I am interested in combining LLMs, spatial perception, and wearable technologies to create more natural and contextually grounded interactions.</p>
+              </li>
+              <li>
+                <h3>Playful and Human-Centered Wellbeing</h3>
+                <p>How can interactive experiences encourage emotional expression, self-reflection, and positive everyday behaviours? I hope to explore how personalisation, playful mechanics, and thoughtful feedback can make digital wellbeing experiences more engaging and meaningful.</p>
+              </li>
+            </ol>
+            <p>Across both directions, I am interested in moving beyond technology that simply completes tasks towards systems that meaningfully support human experiences.</p>
+          </div>
+          <div>
+            <h2>Playful Digital Wellbeing</h2>
+            <p>I am interested in how interactive technologies can make everyday wellbeing experiences more engaging, accessible, and meaningful.</p>
+            <p>My interests include:</p>
+            <ul class="interests">
+              <li><strong>Expressive interaction.</strong> Creating low-pressure opportunities for people to express thoughts and emotions.</li>
+              <li><strong>Personalized experiences.</strong> Exploring how AI can adapt interactions to individual needs and contexts.</li>
+              <li><strong>Meaningful engagement.</strong> Using playful interaction design to encourage participation without making wellbeing feel like another obligation.</li>
+              <li><strong>Actionable feedback.</strong> Presenting information in ways that people can understand and apply in everyday life.</li>
+            </ul>
+            <p>I hope to explore how these ideas can inform the design of digital mental health and wellbeing experiences.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <p class="extras">
+        Violin (Grade 8) · Chinese dance (Grade 10) · Member, IEEE Macau Section Secretariat · Competitions Officer, Faculty of Innovation Engineering Students’ Union, MUST (until May 2027)
+      </p>
+      <p><a href="mailto:iamyinzihan@gmail.com">iamyinzihan@gmail.com</a> · © 2026 Zihan Yin</p>
+    </footer>
+  </div>
+  <script src="./main.js"></script>
+</body>
+</html>
